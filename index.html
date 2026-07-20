@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeAlpha Calculator | Aneesh Rao S V</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Calculator -->
+
+    <div class="calculator">
+
+        <div class="top-bar">
+
+            <h2>🧮 Calculator</h2>
+
+            <button id="themeToggle">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+        <input
+            type="text"
+            id="display"
+            readonly
+            placeholder="0"
+        >
+
+        <div class="buttons">
+
+            <button class="operator clear">AC</button>
+
+            <button class="operator delete">⌫</button>
+
+            <button class="operator">%</button>
+
+            <button class="operator">/</button>
+
+            <button>7</button>
+
+            <button>8</button>
+
+            <button>9</button>
+
+            <button class="operator">*</button>
+
+            <button>4</button>
+
+            <button>5</button>
+
+            <button>6</button>
+
+            <button class="operator">-</button>
+
+            <button>1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button class="operator">+</button>
+
+            <button>0</button>
+
+            <button>.</button>
+
+            <button class="equals">=</button>
+
+        </div>
+
+        <p class="credit">
+            Developed by <strong>Aneesh Rao S V</strong>
+        </p>
+
+    </div>
+
+    <!-- History -->
+
+    <div class="history">
+
+        <div class="history-header">
+
+            <h3>History</h3>
+
+            <button id="clearHistory">
+                Clear
+            </button>
+
+        </div>
+
+        <ul id="historyList">
+
+            <li class="placeholder">
+                No calculations yet...
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

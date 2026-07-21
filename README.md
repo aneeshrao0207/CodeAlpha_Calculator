@@ -1,5 +1,33 @@
 # 🧮 CodeAlpha Calculator
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/CodeAlpha-Frontend%20Internship-blue?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Dark%20Mode-Available-purple?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Keyboard%20Support-Enabled-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge"/>
+
+### 🧮 A Modern Calculator built using HTML, CSS & JavaScript
+
+Developed as **Task 2** for the **CodeAlpha Frontend Development Internship**
+
+</div>
+
+---
+
+# 🧮 CodeAlpha Calculator
+
 A modern, responsive calculator built using **HTML**, **CSS**, and **JavaScript** as part of the **CodeAlpha Frontend Development Internship**.
 
 This calculator provides all basic arithmetic operations along with additional features like Dark/Light Mode, Keyboard Support, Calculation History, and a beautiful Glassmorphism UI.

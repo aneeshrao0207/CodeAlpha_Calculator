@@ -226,4 +226,4 @@ This project is created for learning purposes as part of the CodeAlpha Frontend 
 
 ## ⭐ If you like this project
 
-Give this repository a ⭐ on GitHub.
+Give this repository a Star ⭐ on GitHub.

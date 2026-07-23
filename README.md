@@ -168,7 +168,7 @@ The calculator is optimized for
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/CodeAlpha_Calculator.git
+git clone https://github.com/aneeshrao0207/CodeAlpha_Calculator.git
 ```
 
 2. Open the project folder.
